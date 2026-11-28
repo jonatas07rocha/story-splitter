@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*_stories/
+.DS_Store
+StorySplitter.desktop
